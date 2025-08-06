@@ -1,0 +1,20 @@
+             Mixed Linear Model Regression Results
+===============================================================
+Model:               MixedLM    Dependent Variable:    Score   
+No. Observations:    100        Method:                REML    
+No. Groups:          50         Scale:                 0.2505  
+Min. group size:     2          Log-Likelihood:        -83.6996
+Max. group size:     2          Converged:             Yes     
+Mean group size:     2.0                                       
+---------------------------------------------------------------
+                     Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+---------------------------------------------------------------
+Intercept             3.282    0.405  8.097 0.000  2.488  4.077
+Video[T.Structured]  -0.070    0.114 -0.615 0.539 -0.293  0.153
+Gender[T.女性｜Female]  -0.066    0.401 -0.164 0.870 -0.851  0.719
+Gender[T.男性｜Male]    -0.240    0.405 -0.592 0.554 -1.033  0.553
+Tech[T.是｜Yes]         0.026    0.133  0.194 0.846 -0.234  0.286
+RobotExp[T.是｜Yes]     0.226    0.133  1.704 0.088 -0.034  0.486
+IndustryExp[T.是｜Yes]  0.098    0.122  0.807 0.420 -0.141  0.338
+Group Var             0.037    0.097                           
+===============================================================
